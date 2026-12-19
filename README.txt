@@ -1,14 +1,8 @@
-isorespinner folder package
+# isorespinner-v2.sh
 
-Keep assets/ beside the scripts. The scripts load their GRUB payload from that folder.
+I modified linuxium's isorespinner to unbundle the zip of binaries and support ubuntu 26.04. 
 
-- isorespinner.sh: folder-based copy of the original script.
-- isorespinner-v2.sh: folder-based v2 supporting Ubuntu-family desktop ISOs from 21.04 through 26.04, including EOL archive handling and the modern Casper minimal/standard/live layer layout.
-- assets/: extracted GRUB-32 and EFI payload files; keep this folder beside the scripts.
-
-Run a script from the directory where you want the work directory and resulting ISO, for example:
-
-  /home/ubuntu/isorespinner-folder/isorespinner.sh -i /path/to/image.iso -b GRUB-32
+I only did minimal testing on a linux intel compute stick. 
 
 For Ubuntu-family ISOs from 21.04 through 26.04:
 
